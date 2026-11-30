@@ -59,6 +59,6 @@ in `~/.gradle/gradle.properties`). The eq animation is generated: edit and run `
 
 ## License
 
-LGPL-3.0, see [COPYING.LESSER](COPYING.LESSER) and [LICENSE](LICENSE).
+GPL-3.0, see [LICENSE](LICENSE).
 The bundled [Doto](https://github.com/oliverlalan/Doto) font is under the SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)).
 Not affiliated with Nothing Technology.
